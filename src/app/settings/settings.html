@@ -1,0 +1,115 @@
+<div class="container-fluid mt-4">
+  <div class="row">
+    <div class="col-lg-3">
+      <div class="card shadow-sm mb-4">
+        <div class="card-header bg-white">
+          <h5 class="mb-0">Settings Menu</h5>
+        </div>
+        <div class="list-group list-group-flush">
+          <a href="#" class="list-group-item list-group-item-action active">
+            <i class="bi bi-person me-2"></i>Profile Settings
+          </a>
+          <a href="#" class="list-group-item list-group-item-action">
+            <i class="bi bi-shield-lock me-2"></i>Security
+          </a>
+          <a href="#" class="list-group-item list-group-item-action">
+            <i class="bi bi-bell me-2"></i>Notifications
+          </a>
+          <a href="#" class="list-group-item list-group-item-action">
+            <i class="bi bi-credit-card me-2"></i>Billing
+          </a>
+          <a href="#" class="list-group-item list-group-item-action">
+            <i class="bi bi-sliders me-2"></i>Preferences
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-9">
+      <div class="card shadow-sm">
+        <div class="card-header bg-white d-flex justify-content-between align-items-center">
+          <h5 class="mb-0">Profile Settings</h5>
+          <button class="btn btn-sm btn-outline-secondary">Edit Profile</button>
+        </div>
+        <div class="card-body">
+          <form>
+            <div class="row mb-4">
+              <div class="col-md-3 text-center">
+                <div class="mb-3">
+                  <img src="https://via.placeholder.com/150" class="rounded-circle img-thumbnail" alt="Profile Image">
+                </div>
+                <button class="btn btn-sm btn-outline-primary">Change Photo</button>
+              </div>
+              <div class="col-md-9">
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label class="form-label">First Name</label>
+                    <input type="text" class="form-control" value="Admin" readonly>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Last Name</label>
+                    <input type="text" class="form-control" value="User" readonly>
+                  </div>
+                </div>
+                
+                <div class="mb-3">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" value="admin@example.com" readonly>
+                </div>
+                
+                <div class="mb-3">
+                  <label class="form-label">Role</label>
+                  <input type="text" class="form-control" value="Administrator" readonly>
+                </div>
+              </div>
+            </div>
+            
+            <hr>
+            
+            <h5 class="mb-3">Change Password</h5>
+            <div class="row mb-3">
+              <div class="col-md-4">
+                <label class="form-label">Current Password</label>
+                <input type="password" class="form-control">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label">New Password</label>
+                <input type="password" class="form-control">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label">Confirm New Password</label>
+                <input type="password" class="form-control">
+              </div>
+            </div>
+            
+            <hr>
+            
+            <h5 class="mb-3">System Preferences</h5>
+            <div class="mb-3">
+              <label class="form-label">Theme</label>
+              <select class="form-select">
+                <option>Light</option>
+                <option>Dark</option>
+                <option>System Default</option>
+              </select>
+            </div>
+            
+            <div class="mb-3">
+              <label class="form-label">Timezone</label>
+              <select class="form-select">
+                <option>(UTC-05:00) Eastern Time</option>
+                <option>(UTC-06:00) Central Time</option>
+                <option>(UTC-07:00) Mountain Time</option>
+                <option>(UTC-08:00) Pacific Time</option>
+              </select>
+            </div>
+            
+            <div class="d-flex justify-content-end">
+              <button type="submit" class="btn btn-primary">Save Changes</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
